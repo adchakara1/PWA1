@@ -1,0 +1,27 @@
+{
+  "name": "Figtree Academy - O-Level Tracker",
+  "short_name": "Figtree",
+  "description": "Personal O-Level syllabus and progress tracker for Figtree Academy students.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#2E7D32",
+  "icons": [
+    {
+      "src": "logo2.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo2.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "productivity"],
+  "lang": "en",
+  "scope": "./"
+}
